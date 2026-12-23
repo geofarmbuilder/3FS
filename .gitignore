@@ -34,3 +34,5 @@ runtime/
 .pytest_cache/
 *.pyc
 /deploy/grafana/provisioning/datasources/clickhouse.yaml
+
+/docs/glm-kv/
